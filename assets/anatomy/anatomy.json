@@ -1,0 +1,1379 @@
+[
+  {
+    "id": "FJ1289",
+    "name": "Left cornea",
+    "kind": "eye",
+    "group": "deep",
+    "offset": 0,
+    "vertices": 2824,
+    "indices": 13806
+  },
+  {
+    "id": "FJ1297",
+    "name": "Left iris",
+    "kind": "eye",
+    "group": "deep",
+    "offset": 123000,
+    "vertices": 1716,
+    "indices": 9858
+  },
+  {
+    "id": "FJ1317",
+    "name": "Left sclera",
+    "kind": "eye",
+    "group": "deep",
+    "offset": 203616,
+    "vertices": 20372,
+    "indices": 118512
+  },
+  {
+    "id": "FJ1340",
+    "name": "Right cornea",
+    "kind": "eye",
+    "group": "deep",
+    "offset": 1166592,
+    "vertices": 3091,
+    "indices": 13818
+  },
+  {
+    "id": "FJ1348",
+    "name": "Right iris",
+    "kind": "eye",
+    "group": "deep",
+    "offset": 1296048,
+    "vertices": 1734,
+    "indices": 9744
+  },
+  {
+    "id": "FJ1368",
+    "name": "Right sclera",
+    "kind": "eye",
+    "group": "deep",
+    "offset": 1376640,
+    "vertices": 20582,
+    "indices": 118572
+  },
+  {
+    "id": "FJ1730",
+    "name": "Third ventricle",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 2344896,
+    "vertices": 1994,
+    "indices": 11610
+  },
+  {
+    "id": "FJ1731",
+    "name": "Fourth ventricle",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 2439192,
+    "vertices": 3567,
+    "indices": 20820
+  },
+  {
+    "id": "FJ1732",
+    "name": "Left angular gyrus",
+    "kind": "brain",
+    "group": "parietal",
+    "offset": 2608080,
+    "vertices": 2048,
+    "indices": 10764
+  },
+  {
+    "id": "FJ1733",
+    "name": "Right angular gyrus",
+    "kind": "brain",
+    "group": "parietal",
+    "offset": 2700288,
+    "vertices": 2084,
+    "indices": 10662
+  },
+  {
+    "id": "FJ1734",
+    "name": "Anterior commissure",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 2792952,
+    "vertices": 428,
+    "indices": 2436
+  },
+  {
+    "id": "FJ1735",
+    "name": "Brachium of left superior colliculus",
+    "kind": "brain",
+    "group": "brainstem",
+    "offset": 2812968,
+    "vertices": 144,
+    "indices": 846
+  },
+  {
+    "id": "FJ1736",
+    "name": "Brachium of right superior colliculus",
+    "kind": "brain",
+    "group": "brainstem",
+    "offset": 2819808,
+    "vertices": 138,
+    "indices": 798
+  },
+  {
+    "id": "FJ1737",
+    "name": "Central canal of spinal cord",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 2826312,
+    "vertices": 427,
+    "indices": 2184
+  },
+  {
+    "id": "FJ1738",
+    "name": "Cerebral aqueduct",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 2845296,
+    "vertices": 310,
+    "indices": 1554
+  },
+  {
+    "id": "FJ1741",
+    "name": "Commissure of fornix of forebrain",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 2858952,
+    "vertices": 5400,
+    "indices": 31896
+  },
+  {
+    "id": "FJ1742",
+    "name": "Corpus callosum",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 3116136,
+    "vertices": 16716,
+    "indices": 90696
+  },
+  {
+    "id": "FJ1743",
+    "name": "Habenula",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 3880104,
+    "vertices": 283,
+    "indices": 1152
+  },
+  {
+    "id": "FJ1744",
+    "name": "Left inferior frontal gyrus",
+    "kind": "brain",
+    "group": "frontal",
+    "offset": 3891504,
+    "vertices": 1927,
+    "indices": 9870
+  },
+  {
+    "id": "FJ1745",
+    "name": "Right inferior frontal gyrus",
+    "kind": "brain",
+    "group": "frontal",
+    "offset": 3977232,
+    "vertices": 1928,
+    "indices": 9876
+  },
+  {
+    "id": "FJ1748",
+    "name": "Left insula",
+    "kind": "brain",
+    "group": "limbic",
+    "offset": 4063008,
+    "vertices": 1250,
+    "indices": 7344
+  },
+  {
+    "id": "FJ1749",
+    "name": "Right insula",
+    "kind": "brain",
+    "group": "limbic",
+    "offset": 4122384,
+    "vertices": 1261,
+    "indices": 7344
+  },
+  {
+    "id": "FJ1750",
+    "name": "Left internal capsule",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 4182024,
+    "vertices": 5375,
+    "indices": 32220
+  },
+  {
+    "id": "FJ1751",
+    "name": "Right internal capsule",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 4439904,
+    "vertices": 5376,
+    "indices": 32226
+  },
+  {
+    "id": "FJ1752",
+    "name": "Interventricular foramen",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 4697832,
+    "vertices": 541,
+    "indices": 3204
+  },
+  {
+    "id": "FJ1753",
+    "name": "Left amygdala",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 4723632,
+    "vertices": 202,
+    "indices": 1146
+  },
+  {
+    "id": "FJ1754",
+    "name": "Left caudate nucleus",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 4733064,
+    "vertices": 1334,
+    "indices": 7632
+  },
+  {
+    "id": "FJ1755",
+    "name": "Choroid plexus of cerebral hemisphere",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 4795608,
+    "vertices": 2913,
+    "indices": 14790
+  },
+  {
+    "id": "FJ1757",
+    "name": "Left globus pallidus",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 4924680,
+    "vertices": 3542,
+    "indices": 21240
+  },
+  {
+    "id": "FJ1759",
+    "name": "Left hippocampus proper",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 5094648,
+    "vertices": 492,
+    "indices": 2940
+  },
+  {
+    "id": "FJ1760",
+    "name": "Hypothalamus",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 5118216,
+    "vertices": 1183,
+    "indices": 6150
+  },
+  {
+    "id": "FJ1761",
+    "name": "Brachium of left inferior colliculus",
+    "kind": "brain",
+    "group": "brainstem",
+    "offset": 5171208,
+    "vertices": 156,
+    "indices": 924
+  },
+  {
+    "id": "FJ1762",
+    "name": "Left inferior colliculus",
+    "kind": "brain",
+    "group": "brainstem",
+    "offset": 5178648,
+    "vertices": 81,
+    "indices": 468
+  },
+  {
+    "id": "FJ1763",
+    "name": "Interpeduncular fossa",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 5182464,
+    "vertices": 85,
+    "indices": 174
+  },
+  {
+    "id": "FJ1764",
+    "name": "Lamina terminalis",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 5185200,
+    "vertices": 246,
+    "indices": 858
+  },
+  {
+    "id": "FJ1766",
+    "name": "Left lateral geniculate body",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 5194536,
+    "vertices": 112,
+    "indices": 588
+  },
+  {
+    "id": "FJ1767",
+    "name": "Left lateral ventricle",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 5199576,
+    "vertices": 8986,
+    "indices": 53904
+  },
+  {
+    "id": "FJ1769",
+    "name": "Medulla oblongata",
+    "kind": "brain",
+    "group": "brainstem",
+    "offset": 5630856,
+    "vertices": 3196,
+    "indices": 18108
+  },
+  {
+    "id": "FJ1770",
+    "name": "Left cerebral crus",
+    "kind": "brain",
+    "group": "brainstem",
+    "offset": 5779992,
+    "vertices": 4157,
+    "indices": 19404
+  },
+  {
+    "id": "FJ1775",
+    "name": "Pons",
+    "kind": "brain",
+    "group": "brainstem",
+    "offset": 5957376,
+    "vertices": 5764,
+    "indices": 30912
+  },
+  {
+    "id": "FJ1776",
+    "name": "Left putamen",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 6219360,
+    "vertices": 3642,
+    "indices": 21168
+  },
+  {
+    "id": "FJ1777",
+    "name": "Left stria medullaris of thalamus",
+    "kind": "brain",
+    "group": "brainstem",
+    "offset": 6391440,
+    "vertices": 586,
+    "indices": 2778
+  },
+  {
+    "id": "FJ1778",
+    "name": "Left stria terminalis",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 6416616,
+    "vertices": 545,
+    "indices": 2070
+  },
+  {
+    "id": "FJ1779",
+    "name": "Left superior colliculus",
+    "kind": "brain",
+    "group": "brainstem",
+    "offset": 6437976,
+    "vertices": 93,
+    "indices": 540
+  },
+  {
+    "id": "FJ1780",
+    "name": "Tuber cinereum",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 6442368,
+    "vertices": 627,
+    "indices": 2412
+  },
+  {
+    "id": "FJ1781",
+    "name": "Cerebellum",
+    "kind": "brain",
+    "group": "cerebellum",
+    "offset": 6467064,
+    "vertices": 12098,
+    "indices": 71454
+  },
+  {
+    "id": "FJ1782",
+    "name": "Left thalamus",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 7043232,
+    "vertices": 853,
+    "indices": 5106
+  },
+  {
+    "id": "FJ1787",
+    "name": "Left middle frontal gyrus",
+    "kind": "brain",
+    "group": "frontal",
+    "offset": 7084128,
+    "vertices": 1973,
+    "indices": 10248
+  },
+  {
+    "id": "FJ1788",
+    "name": "Right middle frontal gyrus",
+    "kind": "brain",
+    "group": "frontal",
+    "offset": 7172472,
+    "vertices": 1960,
+    "indices": 9978
+  },
+  {
+    "id": "FJ1789",
+    "name": "Left middle temporal gyrus",
+    "kind": "brain",
+    "group": "temporal",
+    "offset": 7259424,
+    "vertices": 1528,
+    "indices": 8130
+  },
+  {
+    "id": "FJ1790",
+    "name": "Right middle temporal gyrus",
+    "kind": "brain",
+    "group": "temporal",
+    "offset": 7328616,
+    "vertices": 1563,
+    "indices": 8262
+  },
+  {
+    "id": "FJ1795",
+    "name": "Pineal body",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 7399176,
+    "vertices": 292,
+    "indices": 1740
+  },
+  {
+    "id": "FJ1796",
+    "name": "Pituitary gland",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 7413144,
+    "vertices": 609,
+    "indices": 3492
+  },
+  {
+    "id": "FJ1797",
+    "name": "Left postcentral gyrus",
+    "kind": "brain",
+    "group": "parietal",
+    "offset": 7441728,
+    "vertices": 2033,
+    "indices": 10812
+  },
+  {
+    "id": "FJ1798",
+    "name": "Right postcentral gyrus",
+    "kind": "brain",
+    "group": "parietal",
+    "offset": 7533768,
+    "vertices": 2045,
+    "indices": 10812
+  },
+  {
+    "id": "FJ1799",
+    "name": "Posterior commissure",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 7626096,
+    "vertices": 419,
+    "indices": 2502
+  },
+  {
+    "id": "FJ1800",
+    "name": "Left precentral gyrus",
+    "kind": "brain",
+    "group": "frontal",
+    "offset": 7646160,
+    "vertices": 2336,
+    "indices": 12126
+  },
+  {
+    "id": "FJ1801",
+    "name": "Right precentral gyrus",
+    "kind": "brain",
+    "group": "frontal",
+    "offset": 7750728,
+    "vertices": 2382,
+    "indices": 12126
+  },
+  {
+    "id": "FJ1802",
+    "name": "Right caudate nucleus",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 7856400,
+    "vertices": 1334,
+    "indices": 7710
+  },
+  {
+    "id": "FJ1803",
+    "name": "Choroid plexus of cerebral hemisphere",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 7919256,
+    "vertices": 3014,
+    "indices": 14826
+  },
+  {
+    "id": "FJ1805",
+    "name": "Right globus pallidus",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 8050896,
+    "vertices": 2674,
+    "indices": 16032
+  },
+  {
+    "id": "FJ1807",
+    "name": "Right hippocampus proper",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 8179200,
+    "vertices": 515,
+    "indices": 3060
+  },
+  {
+    "id": "FJ1808",
+    "name": "Hypothalamus",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 8203800,
+    "vertices": 1191,
+    "indices": 6084
+  },
+  {
+    "id": "FJ1809",
+    "name": "Brachium of right inferior colliculus",
+    "kind": "brain",
+    "group": "brainstem",
+    "offset": 8256720,
+    "vertices": 133,
+    "indices": 780
+  },
+  {
+    "id": "FJ1810",
+    "name": "Right inferior colliculus",
+    "kind": "brain",
+    "group": "brainstem",
+    "offset": 8263032,
+    "vertices": 104,
+    "indices": 612
+  },
+  {
+    "id": "FJ1811",
+    "name": "Interpeduncular fossa",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 8267976,
+    "vertices": 95,
+    "indices": 228
+  },
+  {
+    "id": "FJ1812",
+    "name": "Lamina terminalis",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 8271168,
+    "vertices": 239,
+    "indices": 834
+  },
+  {
+    "id": "FJ1813",
+    "name": "Right lateral geniculate body",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 8280240,
+    "vertices": 305,
+    "indices": 1812
+  },
+  {
+    "id": "FJ1814",
+    "name": "Right lateral ventricle",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 8294808,
+    "vertices": 9011,
+    "indices": 54048
+  },
+  {
+    "id": "FJ1816",
+    "name": "Right medial geniculate body",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 8727264,
+    "vertices": 101,
+    "indices": 594
+  },
+  {
+    "id": "FJ1816M",
+    "name": "Left medial geniculate body",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 8732064,
+    "vertices": 101,
+    "indices": 594
+  },
+  {
+    "id": "FJ1817",
+    "name": "Right cerebral crus",
+    "kind": "brain",
+    "group": "brainstem",
+    "offset": 8736864,
+    "vertices": 4050,
+    "indices": 19320
+  },
+  {
+    "id": "FJ1822",
+    "name": "Pons",
+    "kind": "brain",
+    "group": "brainstem",
+    "offset": 8911344,
+    "vertices": 6179,
+    "indices": 31038
+  },
+  {
+    "id": "FJ1823",
+    "name": "Right putamen",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 9183792,
+    "vertices": 3690,
+    "indices": 21192
+  },
+  {
+    "id": "FJ1824",
+    "name": "Right stria medullaris of thalamus",
+    "kind": "brain",
+    "group": "brainstem",
+    "offset": 9357120,
+    "vertices": 539,
+    "indices": 2544
+  },
+  {
+    "id": "FJ1825",
+    "name": "Right stria terminalis",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 9380232,
+    "vertices": 651,
+    "indices": 2292
+  },
+  {
+    "id": "FJ1826",
+    "name": "Right superior colliculus",
+    "kind": "brain",
+    "group": "brainstem",
+    "offset": 9405024,
+    "vertices": 91,
+    "indices": 528
+  },
+  {
+    "id": "FJ1827",
+    "name": "Right thalamus",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 9409320,
+    "vertices": 381,
+    "indices": 2274
+  },
+  {
+    "id": "FJ1828",
+    "name": "Tuber cinereum",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 9427560,
+    "vertices": 715,
+    "indices": 2406
+  },
+  {
+    "id": "FJ1829",
+    "name": "Right amygdala",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 9454344,
+    "vertices": 202,
+    "indices": 1152
+  },
+  {
+    "id": "FJ1830",
+    "name": "Cerebellum",
+    "kind": "brain",
+    "group": "cerebellum",
+    "offset": 9463800,
+    "vertices": 12226,
+    "indices": 71646
+  },
+  {
+    "id": "FJ1831",
+    "name": "Medulla oblongata",
+    "kind": "brain",
+    "group": "brainstem",
+    "offset": 10043808,
+    "vertices": 3281,
+    "indices": 18180
+  },
+  {
+    "id": "FJ1832",
+    "name": "Septum of telencephalon",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 10195272,
+    "vertices": 5314,
+    "indices": 17112
+  },
+  {
+    "id": "FJ1833",
+    "name": "Left superior frontal gyrus",
+    "kind": "brain",
+    "group": "frontal",
+    "offset": 10391256,
+    "vertices": 3625,
+    "indices": 19356
+  },
+  {
+    "id": "FJ1834",
+    "name": "Right superior frontal gyrus",
+    "kind": "brain",
+    "group": "frontal",
+    "offset": 10555680,
+    "vertices": 3671,
+    "indices": 19350
+  },
+  {
+    "id": "FJ1841",
+    "name": "Left supramarginal gyrus",
+    "kind": "brain",
+    "group": "parietal",
+    "offset": 10721184,
+    "vertices": 1323,
+    "indices": 7032
+  },
+  {
+    "id": "FJ1842",
+    "name": "Right supramarginal gyrus",
+    "kind": "brain",
+    "group": "parietal",
+    "offset": 10781064,
+    "vertices": 1368,
+    "indices": 6942
+  },
+  {
+    "id": "FJ2810",
+    "name": "Head contour surface",
+    "kind": "head",
+    "group": "deep",
+    "offset": 10841664,
+    "vertices": 14952,
+    "indices": 85170
+  },
+  {
+    "id": "FJ3200",
+    "name": "Frontal bone",
+    "kind": "skull",
+    "group": "skull",
+    "offset": 11541192,
+    "vertices": 8472,
+    "indices": 43530
+  },
+  {
+    "id": "FJ3263",
+    "name": "Left inferior nasal concha",
+    "kind": "skull",
+    "group": "skull",
+    "offset": 11918640,
+    "vertices": 482,
+    "indices": 2214
+  },
+  {
+    "id": "FJ3265",
+    "name": "Left lacrimal bone",
+    "kind": "skull",
+    "group": "skull",
+    "offset": 11939064,
+    "vertices": 366,
+    "indices": 1920
+  },
+  {
+    "id": "FJ3269",
+    "name": "Left maxilla",
+    "kind": "skull",
+    "group": "skull",
+    "offset": 11955528,
+    "vertices": 3577,
+    "indices": 15594
+  },
+  {
+    "id": "FJ3273",
+    "name": "Left palatine bone",
+    "kind": "skull",
+    "group": "skull",
+    "offset": 12103752,
+    "vertices": 1164,
+    "indices": 5814
+  },
+  {
+    "id": "FJ3274",
+    "name": "Left parietal bone",
+    "kind": "skull",
+    "group": "skull",
+    "offset": 12154944,
+    "vertices": 8367,
+    "indices": 39630
+  },
+  {
+    "id": "FJ3281",
+    "name": "Left temporal bone",
+    "kind": "skull",
+    "group": "skull",
+    "offset": 12514272,
+    "vertices": 3013,
+    "indices": 14808
+  },
+  {
+    "id": "FJ3289",
+    "name": "Mandible",
+    "kind": "skull",
+    "group": "skull",
+    "offset": 12645816,
+    "vertices": 2845,
+    "indices": 16728
+  },
+  {
+    "id": "FJ3309",
+    "name": "Occipital bone",
+    "kind": "skull",
+    "group": "skull",
+    "offset": 12781008,
+    "vertices": 6995,
+    "indices": 37350
+  },
+  {
+    "id": "FJ3369",
+    "name": "Right inferior nasal concha",
+    "kind": "skull",
+    "group": "skull",
+    "offset": 13098288,
+    "vertices": 572,
+    "indices": 2142
+  },
+  {
+    "id": "FJ3371",
+    "name": "Right lacrimal bone",
+    "kind": "skull",
+    "group": "skull",
+    "offset": 13120584,
+    "vertices": 401,
+    "indices": 2106
+  },
+  {
+    "id": "FJ3380",
+    "name": "Right parietal bone",
+    "kind": "skull",
+    "group": "skull",
+    "offset": 13138632,
+    "vertices": 8028,
+    "indices": 39006
+  },
+  {
+    "id": "FJ3386",
+    "name": "Right temporal bone",
+    "kind": "skull",
+    "group": "skull",
+    "offset": 13487328,
+    "vertices": 3102,
+    "indices": 14784
+  },
+  {
+    "id": "FJ3392",
+    "name": "Right zygomatic bone",
+    "kind": "skull",
+    "group": "skull",
+    "offset": 13620912,
+    "vertices": 934,
+    "indices": 4668
+  },
+  {
+    "id": "FJ3394",
+    "name": "Sphenoid bone",
+    "kind": "skull",
+    "group": "skull",
+    "offset": 13662000,
+    "vertices": 4957,
+    "indices": 24462
+  },
+  {
+    "id": "FJ6383",
+    "name": "Left nasal bone",
+    "kind": "skull",
+    "group": "skull",
+    "offset": 13878816,
+    "vertices": 295,
+    "indices": 1500
+  },
+  {
+    "id": "FJ6397",
+    "name": "Left zygomatic bone",
+    "kind": "skull",
+    "group": "skull",
+    "offset": 13891896,
+    "vertices": 972,
+    "indices": 4830
+  },
+  {
+    "id": "FJ6468",
+    "name": "Right maxilla",
+    "kind": "skull",
+    "group": "skull",
+    "offset": 13934544,
+    "vertices": 3549,
+    "indices": 16074
+  },
+  {
+    "id": "FJ6470",
+    "name": "Right nasal bone",
+    "kind": "skull",
+    "group": "skull",
+    "offset": 14084016,
+    "vertices": 275,
+    "indices": 1404
+  },
+  {
+    "id": "FJ6471",
+    "name": "Right palatine bone",
+    "kind": "skull",
+    "group": "skull",
+    "offset": 14096232,
+    "vertices": 1162,
+    "indices": 5604
+  },
+  {
+    "id": "FJ6486",
+    "name": "Vomer",
+    "kind": "skull",
+    "group": "skull",
+    "offset": 14146536,
+    "vertices": 3559,
+    "indices": 21306
+  },
+  {
+    "id": "FJ7462",
+    "name": "Left precuneus",
+    "kind": "brain",
+    "group": "parietal",
+    "offset": 14317176,
+    "vertices": 5006,
+    "indices": 25896
+  },
+  {
+    "id": "FJ7462M",
+    "name": "Right precuneus",
+    "kind": "brain",
+    "group": "parietal",
+    "offset": 14540904,
+    "vertices": 4964,
+    "indices": 25896
+  },
+  {
+    "id": "FJ7463",
+    "name": "Left superior parietal lobule",
+    "kind": "brain",
+    "group": "parietal",
+    "offset": 14763624,
+    "vertices": 7090,
+    "indices": 34896
+  },
+  {
+    "id": "FJ7463M",
+    "name": "Right superior parietal lobule",
+    "kind": "brain",
+    "group": "parietal",
+    "offset": 15073368,
+    "vertices": 7044,
+    "indices": 34896
+  },
+  {
+    "id": "FJ7465",
+    "name": "Left anterior orbital gyrus",
+    "kind": "brain",
+    "group": "frontal",
+    "offset": 15382008,
+    "vertices": 5776,
+    "indices": 30270
+  },
+  {
+    "id": "FJ7465M",
+    "name": "Right anterior orbital gyrus",
+    "kind": "brain",
+    "group": "frontal",
+    "offset": 15641712,
+    "vertices": 5765,
+    "indices": 30270
+  },
+  {
+    "id": "FJ7466",
+    "name": "Left lateral orbital gyrus",
+    "kind": "brain",
+    "group": "frontal",
+    "offset": 15901152,
+    "vertices": 4898,
+    "indices": 26520
+  },
+  {
+    "id": "FJ7466M",
+    "name": "Right lateral orbital gyrus",
+    "kind": "brain",
+    "group": "frontal",
+    "offset": 16124784,
+    "vertices": 4878,
+    "indices": 26520
+  },
+  {
+    "id": "FJ7467",
+    "name": "Left medial orbital gyrus",
+    "kind": "brain",
+    "group": "frontal",
+    "offset": 16347936,
+    "vertices": 5438,
+    "indices": 28524
+  },
+  {
+    "id": "FJ7467M",
+    "name": "Right medial orbital gyrus",
+    "kind": "brain",
+    "group": "frontal",
+    "offset": 16592544,
+    "vertices": 5422,
+    "indices": 28524
+  },
+  {
+    "id": "FJ7468",
+    "name": "Left posterior orbital gyrus",
+    "kind": "brain",
+    "group": "frontal",
+    "offset": 16836768,
+    "vertices": 4998,
+    "indices": 25698
+  },
+  {
+    "id": "FJ7468M",
+    "name": "Right posterior orbital gyrus",
+    "kind": "brain",
+    "group": "frontal",
+    "offset": 17059512,
+    "vertices": 4973,
+    "indices": 25698
+  },
+  {
+    "id": "FJ7469",
+    "name": "Left straight gyrus",
+    "kind": "brain",
+    "group": "frontal",
+    "offset": 17281656,
+    "vertices": 7351,
+    "indices": 38406
+  },
+  {
+    "id": "FJ7469M",
+    "name": "Right straight gyrus",
+    "kind": "brain",
+    "group": "frontal",
+    "offset": 17611704,
+    "vertices": 7305,
+    "indices": 38406
+  },
+  {
+    "id": "FJ7470",
+    "name": "Left cingulate gyrus",
+    "kind": "brain",
+    "group": "limbic",
+    "offset": 17940648,
+    "vertices": 20712,
+    "indices": 121800
+  },
+  {
+    "id": "FJ7470M",
+    "name": "Right cingulate gyrus",
+    "kind": "brain",
+    "group": "limbic",
+    "offset": 18924936,
+    "vertices": 20654,
+    "indices": 121800
+  },
+  {
+    "id": "FJ7471",
+    "name": "Left cuneus",
+    "kind": "brain",
+    "group": "occipital",
+    "offset": 19907832,
+    "vertices": 7351,
+    "indices": 40116
+  },
+  {
+    "id": "FJ7471M",
+    "name": "Right cuneus",
+    "kind": "brain",
+    "group": "occipital",
+    "offset": 20244720,
+    "vertices": 7321,
+    "indices": 40116
+  },
+  {
+    "id": "FJ7472",
+    "name": "Left fusiform gyrus",
+    "kind": "brain",
+    "group": "temporal",
+    "offset": 20580888,
+    "vertices": 15199,
+    "indices": 78330
+  },
+  {
+    "id": "FJ7472M",
+    "name": "Right fusiform gyrus",
+    "kind": "brain",
+    "group": "temporal",
+    "offset": 21258984,
+    "vertices": 15147,
+    "indices": 78330
+  },
+  {
+    "id": "FJ7473",
+    "name": "Left inferior temporal gyrus",
+    "kind": "brain",
+    "group": "temporal",
+    "offset": 21935832,
+    "vertices": 16295,
+    "indices": 90006
+  },
+  {
+    "id": "FJ7473M",
+    "name": "Right inferior temporal gyrus",
+    "kind": "brain",
+    "group": "temporal",
+    "offset": 22686936,
+    "vertices": 16191,
+    "indices": 90006
+  },
+  {
+    "id": "FJ7474",
+    "name": "Left lateral occipital gyrus",
+    "kind": "brain",
+    "group": "occipital",
+    "offset": 23435544,
+    "vertices": 10818,
+    "indices": 54438
+  },
+  {
+    "id": "FJ7474M",
+    "name": "Right lateral occipital gyrus",
+    "kind": "brain",
+    "group": "occipital",
+    "offset": 23912928,
+    "vertices": 10709,
+    "indices": 54438
+  },
+  {
+    "id": "FJ7475",
+    "name": "Left lingual gyrus",
+    "kind": "brain",
+    "group": "occipital",
+    "offset": 24387696,
+    "vertices": 5536,
+    "indices": 28110
+  },
+  {
+    "id": "FJ7475M",
+    "name": "Right lingual gyrus",
+    "kind": "brain",
+    "group": "occipital",
+    "offset": 24633000,
+    "vertices": 5515,
+    "indices": 28110
+  },
+  {
+    "id": "FJ7476",
+    "name": "Left parahippocampal gyrus",
+    "kind": "brain",
+    "group": "limbic",
+    "offset": 24877800,
+    "vertices": 4675,
+    "indices": 24972
+  },
+  {
+    "id": "FJ7476M",
+    "name": "Right parahippocampal gyrus",
+    "kind": "brain",
+    "group": "limbic",
+    "offset": 25089888,
+    "vertices": 4661,
+    "indices": 24972
+  },
+  {
+    "id": "FJ7478",
+    "name": "Left superior occipital gyrus",
+    "kind": "brain",
+    "group": "occipital",
+    "offset": 25301640,
+    "vertices": 7365,
+    "indices": 38142
+  },
+  {
+    "id": "FJ7478M",
+    "name": "Right superior occipital gyrus",
+    "kind": "brain",
+    "group": "occipital",
+    "offset": 25630968,
+    "vertices": 7331,
+    "indices": 38142
+  },
+  {
+    "id": "FJ7479",
+    "name": "Left superior temporal gyrus",
+    "kind": "brain",
+    "group": "temporal",
+    "offset": 25959480,
+    "vertices": 7115,
+    "indices": 39834
+  },
+  {
+    "id": "FJ7479M",
+    "name": "Right superior temporal gyrus",
+    "kind": "brain",
+    "group": "temporal",
+    "offset": 26289576,
+    "vertices": 7108,
+    "indices": 39834
+  },
+  {
+    "id": "FJ7481",
+    "name": "Right substantia nigra",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 26619504,
+    "vertices": 5957,
+    "indices": 35484
+  },
+  {
+    "id": "FJ7481M",
+    "name": "Left substantia nigra",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 26904408,
+    "vertices": 5955,
+    "indices": 35484
+  },
+  {
+    "id": "FJ7482",
+    "name": "Right subthalamic nucleus",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 27189264,
+    "vertices": 1462,
+    "indices": 8760
+  },
+  {
+    "id": "FJ7482M",
+    "name": "Left subthalamic nucleus",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 27259392,
+    "vertices": 1464,
+    "indices": 8760
+  },
+  {
+    "id": "FJ7498",
+    "name": "Left fornix of forebrain",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 27329568,
+    "vertices": 2545,
+    "indices": 14346
+  },
+  {
+    "id": "FJ7498M",
+    "name": "Right fornix of forebrain",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 27448032,
+    "vertices": 2537,
+    "indices": 14346
+  },
+  {
+    "id": "FJ7499",
+    "name": "Periventricular nucleus",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 27566304,
+    "vertices": 1309,
+    "indices": 5646
+  },
+  {
+    "id": "FJ7499M",
+    "name": "Periventricular nucleus",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 27620304,
+    "vertices": 1306,
+    "indices": 5646
+  },
+  {
+    "id": "FJ7501",
+    "name": "Right optic nerve",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 27674232,
+    "vertices": 903,
+    "indices": 4518
+  },
+  {
+    "id": "FJ7501M",
+    "name": "Left optic nerve",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 27713976,
+    "vertices": 907,
+    "indices": 4518
+  },
+  {
+    "id": "FJ7502",
+    "name": "Right optic tract",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 27753816,
+    "vertices": 516,
+    "indices": 2736
+  },
+  {
+    "id": "FJ7502M",
+    "name": "Left optic tract",
+    "kind": "brain",
+    "group": "deep",
+    "offset": 27777144,
+    "vertices": 517,
+    "indices": 2736
+  }
+]

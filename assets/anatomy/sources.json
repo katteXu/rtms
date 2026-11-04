@@ -1,0 +1,920 @@
+[
+  {
+    "id": "FJ1289",
+    "name": "Left cornea",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1289_BP23245_FMA58240_Left%20cornea.obj",
+    "sha256": "0b228cf8476976f9006f5a67b3d17395c02be0a821c1a1fa11946c102526e811"
+  },
+  {
+    "id": "FJ1297",
+    "name": "Left iris",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1297_BP21342_FMA58237_Left%20iris.obj",
+    "sha256": "bc59a3860b3323d729230a9e11535d2befbc39df58e2346b14b6365c400bfb59"
+  },
+  {
+    "id": "FJ1317",
+    "name": "Left sclera",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1317_BP23104_FMA58272_Left%20sclera.obj",
+    "sha256": "26b8c2f961383915b00e0af369d2245e017a87373b7cffc0adefab7690488f92"
+  },
+  {
+    "id": "FJ1340",
+    "name": "Right cornea",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1340_BP23300_FMA58239_Right%20cornea.obj",
+    "sha256": "54355243527186388cb0639d8c0b93917f1fdf3561cc16e4ce8c79d46fd2f152"
+  },
+  {
+    "id": "FJ1348",
+    "name": "Right iris",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1348_BP21327_FMA58236_Right%20iris.obj",
+    "sha256": "faa81813b4ba2000575e3c21a1b4a95465985ac95bf7bb05e7d4d4025a8b067f"
+  },
+  {
+    "id": "FJ1368",
+    "name": "Right sclera",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1368_BP23243_FMA58271_Right%20sclera.obj",
+    "sha256": "d39f10554c9ea9964c3b0cc4a3c355f72c617cab2be07a4579070b7b9e07214f"
+  },
+  {
+    "id": "FJ1730",
+    "name": "Third ventricle",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1730_BP24045_FMA78454_Third%20ventricle.obj",
+    "sha256": "e6b1afeb42e66e0d0ea61a455d400a56b97818d7b839c315817930a4105467b1"
+  },
+  {
+    "id": "FJ1731",
+    "name": "Fourth ventricle",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1731_BP21438_FMA78469_Fourth%20ventricle.obj",
+    "sha256": "435554e5477425d9db18c118f0a34bed899e37fae77843a88f55a926f032ff08"
+  },
+  {
+    "id": "FJ1732",
+    "name": "Left angular gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1732_BP21657_FMA72670_Left%20angular%20gyrus.obj",
+    "sha256": "b4091377b4dfd33f33a84a9a66f12f47fa534f6535429b2b0c0d4594a5b166cd"
+  },
+  {
+    "id": "FJ1733",
+    "name": "Right angular gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1733_BP23987_FMA72669_Right%20angular%20gyrus.obj",
+    "sha256": "c8dd20ce18616ea43c4935733899a96ebf092de1eb65fe97f5dc6fec866cac68"
+  },
+  {
+    "id": "FJ1734",
+    "name": "Anterior commissure",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1734_BP24031_FMA61961_Anterior%20commissure.obj",
+    "sha256": "fc1aaf7b44203ffeddc7807cd5f4323cc5f0afb5cfa93ef9b2d138e18a46bb85"
+  },
+  {
+    "id": "FJ1735",
+    "name": "Brachium of left superior colliculus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1735_BP23528_FMA73462_Brachium%20of%20left%20superior%20colliculus.obj",
+    "sha256": "f1a9ebd0749b9bd728580ec5289778577f55e3e3632a283a9f54755360d2d3ef"
+  },
+  {
+    "id": "FJ1736",
+    "name": "Brachium of right superior colliculus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1736_BP23605_FMA73461_Brachium%20of%20right%20superior%20colliculus.obj",
+    "sha256": "44d9ac1d17dd67596d0c00d140773de84b1044e294db174e485e8fd0790b4625"
+  },
+  {
+    "id": "FJ1737",
+    "name": "Central canal of spinal cord",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1737_BP21401_FMA78497_Central%20canal%20of%20spinal%20cord.obj",
+    "sha256": "eacfd3749020d68189afe623f850f937a9b6d1d8860c4ba72fcb8be087988c44"
+  },
+  {
+    "id": "FJ1738",
+    "name": "Cerebral aqueduct",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1738_BP22739_FMA78467_Cerebral%20aqueduct.obj",
+    "sha256": "09bce4c609f50506708e9a4ed3ab70f2fb4d4ea8de1ef92340fa8fa35ab31021"
+  },
+  {
+    "id": "FJ1741",
+    "name": "Commissure of fornix of forebrain",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1741_BP21495_FMA61970_Commissure%20of%20fornix%20of%20forebrain.obj",
+    "sha256": "9b445cf6e793fce3ee44dc652259aac021d3bacfa33b8b9df51ca3d037aa760f"
+  },
+  {
+    "id": "FJ1742",
+    "name": "Corpus callosum",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1742_BP21574_FMA86464_Corpus%20callosum.obj",
+    "sha256": "e7bed983960e969cf952245cc16cdd7a21b3c19705500f6c044a909a4fe28045"
+  },
+  {
+    "id": "FJ1743",
+    "name": "Habenula",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1743_BP22971_FMA62032_Habenula.obj",
+    "sha256": "ccb7f0eff4dba0ec780f0580830045e52f67915a65f15598ac53e7751fa6b663"
+  },
+  {
+    "id": "FJ1744",
+    "name": "Left inferior frontal gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1744_BP22402_FMA72658_Left%20inferior%20frontal%20gyrus.obj",
+    "sha256": "52fbd7c171a48cc746e221e2caf7285dd3236d1997471a83a1d871be477e410a"
+  },
+  {
+    "id": "FJ1745",
+    "name": "Right inferior frontal gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1745_BP22397_FMA72657_Right%20inferior%20frontal%20gyrus.obj",
+    "sha256": "b4d47e04b64092abc56e522a3e1e49f74bed6afebaf1061a6567d842b724c464"
+  },
+  {
+    "id": "FJ1748",
+    "name": "Left insula",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1748_BP23978_FMA72978_Left%20insula.obj",
+    "sha256": "941d824f461433d486be6291a55e5b9aad880f759e16b616a04fecae3d2d3a38"
+  },
+  {
+    "id": "FJ1749",
+    "name": "Right insula",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1749_BP21973_FMA72977_Right%20insula.obj",
+    "sha256": "c724379de905744b0a6ffea5a20376af1a521bd577e9abdca9665dfd3daf39e0"
+  },
+  {
+    "id": "FJ1750",
+    "name": "Left internal capsule",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1750_BP22348_FMA72907_Left%20internal%20capsule.obj",
+    "sha256": "cb931c008468da46fedbfeb3658cf558a057943ea175d7fbb0de3a42774c585f"
+  },
+  {
+    "id": "FJ1751",
+    "name": "Right internal capsule",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1751_BP22231_FMA72906_Right%20internal%20capsule.obj",
+    "sha256": "9730c79f00ae16b6291626dbf6a01839628758883f2637223796487bdbd1ee63"
+  },
+  {
+    "id": "FJ1752",
+    "name": "Interventricular foramen",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1752_BP21789_FMA75351_Interventricular%20foramen.obj",
+    "sha256": "d10d97dde9632ec6e4f0f4f71e2c71cc792915a605883dea006f8be585ec76ae"
+  },
+  {
+    "id": "FJ1753",
+    "name": "Left amygdala",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1753_BP20316_FMA72833_Left%20amygdala.obj",
+    "sha256": "41d3dad78b664b8cf1556dadf51fabfb41453f6e92b67099c0bde4429ab1154e"
+  },
+  {
+    "id": "FJ1754",
+    "name": "Left caudate nucleus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1754_BP23921_FMA72827_Left%20caudate%20nucleus.obj",
+    "sha256": "e14317d10dc2ee6ee38dc920973154049936c48e6151b6b619953af7d0878cd1"
+  },
+  {
+    "id": "FJ1755",
+    "name": "Choroid plexus of cerebral hemisphere",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1755_BP21421_FMA61934_Choroid%20plexus%20of%20cerebral%20hemisphere.obj",
+    "sha256": "0006169068786745377d33ed5ea3d64073a2607bb2b5cfb2cb2e9c5cfad1f710"
+  },
+  {
+    "id": "FJ1757",
+    "name": "Left globus pallidus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1757_BP20205_FMA72831_Left%20globus%20pallidus.obj",
+    "sha256": "1431210b8185f3aba17d92456f847662ba5eb81ec764dfbfb021622815ac67e9"
+  },
+  {
+    "id": "FJ1759",
+    "name": "Left hippocampus proper",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1759_BP24047_FMA72714_Left%20hippocampus%20proper.obj",
+    "sha256": "40a18c0e3266a029629e1faa19a81b88b6623428a33362fc87596234f4ac9986"
+  },
+  {
+    "id": "FJ1760",
+    "name": "Hypothalamus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1760_BP21294_FMA62008_Hypothalamus.obj",
+    "sha256": "c905d57330e86bcbc62f1494346fe25d77579bd3c10faa38c6cde4216288028c"
+  },
+  {
+    "id": "FJ1761",
+    "name": "Brachium of left inferior colliculus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1761_BP23602_FMA73464_Brachium%20of%20left%20inferior%20colliculus.obj",
+    "sha256": "d2884ebe88d5a8d291a4ff53cfc1f51f4f5ebce2280e0e57ad85616d0cf5a968"
+  },
+  {
+    "id": "FJ1762",
+    "name": "Left inferior colliculus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1762_BP22120_FMA73435_Left%20inferior%20colliculus.obj",
+    "sha256": "70be6021611e7c6915b81766efc5af20756bfd6672bdeee06de335a7745f723a"
+  },
+  {
+    "id": "FJ1763",
+    "name": "Interpeduncular fossa",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1763_BP21479_FMA83740_Interpeduncular%20fossa.obj",
+    "sha256": "01e2fcfd55c65446f6d706fba25f78ef3fa7e151c4919064b786703a340b243e"
+  },
+  {
+    "id": "FJ1764",
+    "name": "Lamina terminalis",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1764_BP23777_FMA61975_Lamina%20terminalis.obj",
+    "sha256": "400421689f7305fa220f2a5453f9d7176c83f843af3edbb3bbd266e7a2a12c6a"
+  },
+  {
+    "id": "FJ1766",
+    "name": "Left lateral geniculate body",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1766_BP20469_FMA73304_Left%20lateral%20geniculate%20body.obj",
+    "sha256": "60ecc4fc4e8de61c6180964c828541105f261ccf82e90f5981c1082b7de4314d"
+  },
+  {
+    "id": "FJ1767",
+    "name": "Left lateral ventricle",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1767_BP21451_FMA78450_Left%20lateral%20ventricle.obj",
+    "sha256": "9a3f09c74003e3f4f86f087999b94e81ac49efbff3ad0cc90aaf4ce69b4f7954"
+  },
+  {
+    "id": "FJ1769",
+    "name": "Medulla oblongata",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1769_BP23201_FMA62004_Medulla%20oblongata.obj",
+    "sha256": "6d898f913df68a12422df564f54ddf6ee4d73c6a412808b456f23f1b2c9330eb"
+  },
+  {
+    "id": "FJ1770",
+    "name": "Left cerebral crus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1770_BP19692_FMA242162_Left%20cerebral%20crus.obj",
+    "sha256": "4e7f9246c039cdca2cc46b6fb638e5dce34140c460e8c35848228a98359a3a87"
+  },
+  {
+    "id": "FJ1775",
+    "name": "Pons",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1775_BP22028_FMA67943_Pons.obj",
+    "sha256": "755d10a5b4f471ed02b3188e2d70254a02152b89c803913afeec39cfac2131ec"
+  },
+  {
+    "id": "FJ1776",
+    "name": "Left putamen",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1776_BP20313_FMA72829_Left%20putamen.obj",
+    "sha256": "a0abd6e6f017a26517d29d4c0d00a34adfeb6ae89dfb2e9c74493aa8146db731"
+  },
+  {
+    "id": "FJ1777",
+    "name": "Left stria medullaris of thalamus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1777_BP23489_FMA73414_Left%20stria%20medullaris%20of%20thalamus.obj",
+    "sha256": "25764b594e07c24c0f70c81aa401ea0f3fa6edd976e397c736d3f1672273a33c"
+  },
+  {
+    "id": "FJ1778",
+    "name": "Left stria terminalis",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1778_BP20186_FMA72940_Left%20stria%20terminalis.obj",
+    "sha256": "4800534811cd5851309f23365a63ead48aadadab50c9c6e4db306646da504592"
+  },
+  {
+    "id": "FJ1779",
+    "name": "Left superior colliculus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1779_BP20130_FMA73423_Left%20superior%20colliculus.obj",
+    "sha256": "20fa477d93d095efe6995e420755e8d72ea494bf0928e7d3ad380d5a599fa55f"
+  },
+  {
+    "id": "FJ1780",
+    "name": "Tuber cinereum",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1780_BP22167_FMA62327_Tuber%20cinereum.obj",
+    "sha256": "da1ed143a5094de8ff34736499c2e02dc5440610692d03e4730dc3a24e78c121"
+  },
+  {
+    "id": "FJ1781",
+    "name": "Cerebellum",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1781_BP22033_FMA67944_Cerebellum.obj",
+    "sha256": "58a6513be18c30875ae3bc124a0c7658ad1dbb060391fb4b48a5c43bac91d03e"
+  },
+  {
+    "id": "FJ1782",
+    "name": "Left thalamus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1782_BP21462_FMA258716_Left%20thalamus.obj",
+    "sha256": "5ec986cc2be7519115ac6e1dfc8679de7164d56dbbae32ded69d584cb3fddf63"
+  },
+  {
+    "id": "FJ1787",
+    "name": "Left middle frontal gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1787_BP22367_FMA72656_Left%20middle%20frontal%20gyrus.obj",
+    "sha256": "e6ca6e379b91d5f203c15f9f064e3958e390f91f819458f5fc4f37a4ce52344a"
+  },
+  {
+    "id": "FJ1788",
+    "name": "Right middle frontal gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1788_BP20959_FMA72655_Right%20middle%20frontal%20gyrus.obj",
+    "sha256": "6a615bb30f034dfea5e954aef0f6a182e7aa32cf19e2bfd307c2a9a091ed3461"
+  },
+  {
+    "id": "FJ1789",
+    "name": "Left middle temporal gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1789_BP22697_FMA72686_Left%20middle%20temporal%20gyrus.obj",
+    "sha256": "6c7165ea255b5d2da30ce1102b0f041e50a047e73c085e8a853e45b05ce5d6bb"
+  },
+  {
+    "id": "FJ1790",
+    "name": "Right middle temporal gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1790_BP22182_FMA72685_Right%20middle%20temporal%20gyrus.obj",
+    "sha256": "6c77777a0abb4171da95d9f37edfdf7ba3f53d828b9df6a73e77e6c976592397"
+  },
+  {
+    "id": "FJ1795",
+    "name": "Pineal body",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1795_BP21418_FMA62033_Pineal%20body.obj",
+    "sha256": "8438f756dc24c4aca4ea6db11a15a5bb33f2f5e4c12ba0a964175561a922d2a0"
+  },
+  {
+    "id": "FJ1796",
+    "name": "Pituitary gland",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1796_BP23814_FMA13889_Pituitary%20gland.obj",
+    "sha256": "545f63719b069a73dedff8c54dc716546726ddbc837d818a6c77dda1a966e93c"
+  },
+  {
+    "id": "FJ1797",
+    "name": "Left postcentral gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1797_BP22179_FMA72666_Left%20postcentral%20gyrus.obj",
+    "sha256": "b15debc6839323f9465abd0ffbdb3e589c567110c77000a25de09ef85d086a9c"
+  },
+  {
+    "id": "FJ1798",
+    "name": "Right postcentral gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1798_BP22140_FMA72665_Right%20postcentral%20gyrus.obj",
+    "sha256": "654bfc5d371b721596ef891e528905caa810031541de3da6d53045be2a119484"
+  },
+  {
+    "id": "FJ1799",
+    "name": "Posterior commissure",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1799_BP22899_FMA62072_Posterior%20commissure.obj",
+    "sha256": "416714570db67582c972814bc95784144b26df73163ff805be99ae687e8d8462"
+  },
+  {
+    "id": "FJ1800",
+    "name": "Left precentral gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1800_BP22183_FMA72662_Left%20precentral%20gyrus.obj",
+    "sha256": "8d2f96c138a533222e1f70ea80c07ba0699e0985fa46e6f394bc64326c168d9c"
+  },
+  {
+    "id": "FJ1801",
+    "name": "Right precentral gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1801_BP22215_FMA72661_Right%20precentral%20gyrus.obj",
+    "sha256": "9520c6260fdad81f12bb0a7d3ff4288a9ca82e894c612cb2ce2856a8a204dece"
+  },
+  {
+    "id": "FJ1802",
+    "name": "Right caudate nucleus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1802_BP20207_FMA72826_Right%20caudate%20nucleus.obj",
+    "sha256": "d26243a9a0c620f661c199e33539b4c7e00ea2fa949bec15ff66e7e6b9442dde"
+  },
+  {
+    "id": "FJ1803",
+    "name": "Choroid plexus of cerebral hemisphere",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1803_BP21421_FMA61934_Choroid%20plexus%20of%20cerebral%20hemisphere.obj",
+    "sha256": "6279d394ff3d16d327adcb993f84d7221db18d13a9bded2572324a34a29b0339"
+  },
+  {
+    "id": "FJ1805",
+    "name": "Right globus pallidus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1805_BP20297_FMA72830_Right%20globus%20pallidus.obj",
+    "sha256": "3c41d95b54f41c2480a054c29a5254dbe08022ef763137d36942ea72d90a87a4"
+  },
+  {
+    "id": "FJ1807",
+    "name": "Right hippocampus proper",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1807_BP24044_FMA72713_Right%20hippocampus%20proper.obj",
+    "sha256": "08882d712afe4782a89fa92d7290398938f1c2d099fa49c418f91b452d8e2f4a"
+  },
+  {
+    "id": "FJ1808",
+    "name": "Hypothalamus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1808_BP21294_FMA62008_Hypothalamus.obj",
+    "sha256": "677133923905d836da89e3641e006e35565412a6e8f8b22966ad1c807164dcd0"
+  },
+  {
+    "id": "FJ1809",
+    "name": "Brachium of right inferior colliculus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1809_BP22786_FMA73463_Brachium%20of%20right%20inferior%20colliculus.obj",
+    "sha256": "cb0f132320bec42b67f6fdb48f4528b4a1204fb4e6003754624adbbac8c4e538"
+  },
+  {
+    "id": "FJ1810",
+    "name": "Right inferior colliculus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1810_BP23935_FMA73434_Right%20inferior%20colliculus.obj",
+    "sha256": "7d3edffaaa8fd68f3463b78cf918fe170f75bdce56a7f964790eb90a79045c5c"
+  },
+  {
+    "id": "FJ1811",
+    "name": "Interpeduncular fossa",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1811_BP21479_FMA83740_Interpeduncular%20fossa.obj",
+    "sha256": "9722293ebfcf6d71647f1325531e1add22070652f0b8dc9dcd83b0765f2a98e8"
+  },
+  {
+    "id": "FJ1812",
+    "name": "Lamina terminalis",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1812_BP23777_FMA61975_Lamina%20terminalis.obj",
+    "sha256": "b11827e97f31554a61352aa042ef80487555be6f54704adc9aff56397d2684d4"
+  },
+  {
+    "id": "FJ1813",
+    "name": "Right lateral geniculate body",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1813_BP20476_FMA73303_Right%20lateral%20geniculate%20body.obj",
+    "sha256": "2618681d77c53c47e0d6a136af999e06f17954b4b41758a1b328024974deb2e6"
+  },
+  {
+    "id": "FJ1814",
+    "name": "Right lateral ventricle",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1814_BP22737_FMA78449_Right%20lateral%20ventricle.obj",
+    "sha256": "be59d0963dcb60470b14d456417ef694bf5da894bf8c86cbbadb159282d3ad2a"
+  },
+  {
+    "id": "FJ1816",
+    "name": "Right medial geniculate body",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1816_BP20529_FMA73309_Right%20medial%20geniculate%20body.obj",
+    "sha256": "39c27404ad340146af9e5fdc1b1a05ec48cd3fe0aa02b48eadeb54a51bfff71d"
+  },
+  {
+    "id": "FJ1816M",
+    "name": "Left medial geniculate body",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1816M_BP23854_FMA73310_Left%20medial%20geniculate%20body.obj",
+    "sha256": "41c3604b871926f16b53c5bcc38af813d9bf7357440a04bcb1c8e2f12156d77d"
+  },
+  {
+    "id": "FJ1817",
+    "name": "Right cerebral crus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1817_BP19691_FMA242160_Right%20cerebral%20crus.obj",
+    "sha256": "0fc89fa6d21b627912df8618c18d95846459660f65cb4b26da6dac8499f0379b"
+  },
+  {
+    "id": "FJ1822",
+    "name": "Pons",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1822_BP22028_FMA67943_Pons.obj",
+    "sha256": "850dd4aa348b95a47c3e79cfcd0c745266f1254155e5af7ce2c3258bb9ea5cbf"
+  },
+  {
+    "id": "FJ1823",
+    "name": "Right putamen",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1823_BP20196_FMA72828_Right%20putamen.obj",
+    "sha256": "ebcd224e3abccee31cfb3fa6d1dc80be2fbb9de0e51dc487ce622aab85deaaf3"
+  },
+  {
+    "id": "FJ1824",
+    "name": "Right stria medullaris of thalamus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1824_BP23630_FMA73413_Right%20stria%20medullaris%20of%20thalamus.obj",
+    "sha256": "7fb9f6a8c3c6ac40ba152b1e2376e1715b61788d3fa72a2a1f059e8eba210282"
+  },
+  {
+    "id": "FJ1825",
+    "name": "Right stria terminalis",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1825_BP24069_FMA72939_Right%20stria%20terminalis.obj",
+    "sha256": "6ac6d2293b9dc89056881b6a910503346d165888c3913ac470e9b776480f6fb0"
+  },
+  {
+    "id": "FJ1826",
+    "name": "Right superior colliculus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1826_BP22114_FMA73422_Right%20superior%20colliculus.obj",
+    "sha256": "76b599400e911f82360e5760e3c62663dc5335b4b67321583ce5846770847690"
+  },
+  {
+    "id": "FJ1827",
+    "name": "Right thalamus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1827_BP21533_FMA258714_Right%20thalamus.obj",
+    "sha256": "9b4d914f47a49a2c77a0bb99e84fa11494a1dba124120a5646e2615d38527756"
+  },
+  {
+    "id": "FJ1828",
+    "name": "Tuber cinereum",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1828_BP22167_FMA62327_Tuber%20cinereum.obj",
+    "sha256": "af2d51ff0d06e454f95a4da06ab5cf31e57895e06a1d910624ebdb6ef26c1b2a"
+  },
+  {
+    "id": "FJ1829",
+    "name": "Right amygdala",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1829_BP20277_FMA72832_Right%20amygdala.obj",
+    "sha256": "b2d79c61901ecd356cd2d07369a58f96174bf21f9076c081416d6bf94efc6ce1"
+  },
+  {
+    "id": "FJ1830",
+    "name": "Cerebellum",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1830_BP22033_FMA67944_Cerebellum.obj",
+    "sha256": "cf82a264696bdef138dd0f22e8a4d2fff4df4b04229410cc9212809a0ce16514"
+  },
+  {
+    "id": "FJ1831",
+    "name": "Medulla oblongata",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1831_BP23201_FMA62004_Medulla%20oblongata.obj",
+    "sha256": "eab7e3bcb83eea47987673233d3965ea29a9b9e3d00bab9393c5ed12823f286e"
+  },
+  {
+    "id": "FJ1832",
+    "name": "Septum of telencephalon",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1832_BP21514_FMA61842_Septum%20of%20telencephalon.obj",
+    "sha256": "a4c4ebef18b5b0c0a74ed97a22cc2da8be6d5f45bb08ded8e348ee65f886e545"
+  },
+  {
+    "id": "FJ1833",
+    "name": "Left superior frontal gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1833_BP22376_FMA72654_Left%20superior%20frontal%20gyrus.obj",
+    "sha256": "2e2abf960f62ffa0ae8c26656778be0764bdc2b612c238bdace447a40e8b03dd"
+  },
+  {
+    "id": "FJ1834",
+    "name": "Right superior frontal gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1834_BP23996_FMA72653_Right%20superior%20frontal%20gyrus.obj",
+    "sha256": "aa9948bdcefc28f079768397361f2ea640d81dac7dcf9ede83fb30ead3b964e7"
+  },
+  {
+    "id": "FJ1841",
+    "name": "Left supramarginal gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1841_BP22180_FMA72668_Left%20supramarginal%20gyrus.obj",
+    "sha256": "2217ead15bb83b7556f1efca934afa2f308f1d9d606ba86cfd72b40a3ea7b7e6"
+  },
+  {
+    "id": "FJ1842",
+    "name": "Right supramarginal gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ1842_BP22255_FMA72667_Right%20supramarginal%20gyrus.obj",
+    "sha256": "f341ba331d13d72ecbe311e73f681b122bedb4d896263958327e236e50c06999"
+  },
+  {
+    "id": "FJ2810",
+    "name": "Skin",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ2810_BP22617_FMA7163_Skin.obj",
+    "sha256": "b96705b91fb861e4f63ca116c5fdc2c79d772083e9595ba1c0122a86ff2f7282"
+  },
+  {
+    "id": "FJ3200",
+    "name": "Frontal bone",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ3200_BP22997_FMA52734_Frontal%20bone.obj",
+    "sha256": "6a5a6c364c07703d53ff5da743babde5cceb5187023eb6fb56ac32cba02c057b"
+  },
+  {
+    "id": "FJ3263",
+    "name": "Left inferior nasal concha",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ3263_BP22607_FMA54738_Left%20inferior%20nasal%20concha.obj",
+    "sha256": "56d8ae2f36071f0187a243a9f9c064536a743583f9089ad88433441328885944"
+  },
+  {
+    "id": "FJ3265",
+    "name": "Left lacrimal bone",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ3265_BP23042_FMA53646_Left%20lacrimal%20bone.obj",
+    "sha256": "c042fb00ea4945552703ea1960233145ce67da5313be3e2f980cd295d99719da"
+  },
+  {
+    "id": "FJ3269",
+    "name": "Left maxilla",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ3269_BP23755_FMA53650_Left%20maxilla.obj",
+    "sha256": "59b3ee93b5894c800594be3e7860488c65277f1177ae79744816aecb4b5e6da1"
+  },
+  {
+    "id": "FJ3273",
+    "name": "Left palatine bone",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ3273_BP23315_FMA53656_Left%20palatine%20bone.obj",
+    "sha256": "aa5963fce152c007c00b767130923ce5912d026f16cb5454d6acb47082826299"
+  },
+  {
+    "id": "FJ3274",
+    "name": "Left parietal bone",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ3274_BP23158_FMA52789_Left%20parietal%20bone.obj",
+    "sha256": "73652930ff6999709640f702a2db64b9549df21a84be6ffa33eac733f026d5d0"
+  },
+  {
+    "id": "FJ3281",
+    "name": "Left temporal bone",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ3281_BP23760_FMA52739_Left%20temporal%20bone.obj",
+    "sha256": "d4e9a662ad120e5cdaa18a8aac1abc16b0fd239a0cdc69f4fadce4015bbfdac7"
+  },
+  {
+    "id": "FJ3289",
+    "name": "Mandible",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ3289_BP22817_FMA52748_Mandible.obj",
+    "sha256": "f0250d55be8e912e9465c55a4c966f9f3bed709f503d3069d3cd19479bbcfe2b"
+  },
+  {
+    "id": "FJ3309",
+    "name": "Occipital bone",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ3309_BP23972_FMA52735_Occipital%20bone.obj",
+    "sha256": "4447f4d6d6bb111465598b29fba900931226757a538df3c4d3ad6e66ef973577"
+  },
+  {
+    "id": "FJ3369",
+    "name": "Right inferior nasal concha",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ3369_BP23235_FMA54737_Right%20inferior%20nasal%20concha.obj",
+    "sha256": "04093e7f4a2527c20126e063f821cfe7ec9eb76d7e9610011311b4a874a54d8e"
+  },
+  {
+    "id": "FJ3371",
+    "name": "Right lacrimal bone",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ3371_BP23129_FMA53645_Right%20lacrimal%20bone.obj",
+    "sha256": "6c0b8ef764ecaa4f9087961296afffcfdc8d87e6dc6baa6bd1255db04f812e20"
+  },
+  {
+    "id": "FJ3380",
+    "name": "Right parietal bone",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ3380_BP23064_FMA52788_Right%20parietal%20bone.obj",
+    "sha256": "ef9812913a8593b50ae384955418c0c2339933740473e85b9e3b309a777ecf21"
+  },
+  {
+    "id": "FJ3386",
+    "name": "Right temporal bone",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ3386_BP23685_FMA52738_Right%20temporal%20bone.obj",
+    "sha256": "ca1defb8b800c22dc3f9b6723a3b5e73dbdf847e1f9c0f4f10567225af22ec29"
+  },
+  {
+    "id": "FJ3392",
+    "name": "Right zygomatic bone",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ3392_BP23110_FMA52892_Right%20zygomatic%20bone.obj",
+    "sha256": "81400b9ebe1b4cf54a9d6eeb6676681ffe4fd962e68350a38ec2349ba170928b"
+  },
+  {
+    "id": "FJ3394",
+    "name": "Sphenoid bone",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ3394_BP23082_FMA52736_Sphenoid%20bone.obj",
+    "sha256": "955ce48240d3037006bb724e1d39eb7b6939e15ce3ef53019a8058cfc19b99e4"
+  },
+  {
+    "id": "FJ6383",
+    "name": "Left nasal bone",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ6383_BP23333_FMA53648_Left%20nasal%20bone.obj",
+    "sha256": "ebc3e68ab27e2db2edb2670796b1c6f27f15f00d2a28dfb66e238db0e1776316"
+  },
+  {
+    "id": "FJ6397",
+    "name": "Left zygomatic bone",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ6397_BP23337_FMA52893_Left%20zygomatic%20bone.obj",
+    "sha256": "8c2f6268384033dda1838e93f9193e1c953e67455e03bfe4bd3d7f2d496094b4"
+  },
+  {
+    "id": "FJ6468",
+    "name": "Right maxilla",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ6468_BP23661_FMA53649_Right%20maxilla.obj",
+    "sha256": "3196db146176e19064a6268a2d87ddf1217f9e903f2f01f76acdd4b4a7b30695"
+  },
+  {
+    "id": "FJ6470",
+    "name": "Right nasal bone",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ6470_BP23260_FMA53647_Right%20nasal%20bone.obj",
+    "sha256": "4bb561d5b081aa72739c846e7246fd6de22fa4301e148e6228d233cf62abc2d0"
+  },
+  {
+    "id": "FJ6471",
+    "name": "Right palatine bone",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ6471_BP24091_FMA53655_Right%20palatine%20bone.obj",
+    "sha256": "4d6b5b45405f2ddefdd99f5e78115326074c080e6e481bb06716dcada4e9c08e"
+  },
+  {
+    "id": "FJ6486",
+    "name": "Vomer",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ6486_BP22288_FMA9710_Vomer.obj",
+    "sha256": "511883f99b87558eb8fbc59c2c1a7531640911e2ae95d67b8187f4b5456a78d5"
+  },
+  {
+    "id": "FJ7462",
+    "name": "Left precuneus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7462_BP29926_FMA72674_Left%20precuneus.obj",
+    "sha256": "862da9144e77c8f8ba57ddf891e3840de623fd56466f9c108514bbb8a2719675"
+  },
+  {
+    "id": "FJ7462M",
+    "name": "Right precuneus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7462M_BP29930_FMA72673_Right%20precuneus.obj",
+    "sha256": "b79d31c480296763aa56f29aba364f739053ac23a0707947eefd2355e619ad58"
+  },
+  {
+    "id": "FJ7463",
+    "name": "Left superior parietal lobule",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7463_BP22159_FMA72672_Left%20superior%20parietal%20lobule.obj",
+    "sha256": "9c37400a0047439901bc872d1255b83ff4c84774564c77557efa2c15b3649e6b"
+  },
+  {
+    "id": "FJ7463M",
+    "name": "Right superior parietal lobule",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7463M_BP22214_FMA72671_Right%20superior%20parietal%20lobule.obj",
+    "sha256": "422948376b4795386e3c2eeedae94530e7b92e530df5c6f1a32ad2338527b82f"
+  },
+  {
+    "id": "FJ7465",
+    "name": "Left anterior orbital gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7465_BP29911_FMA256200_Left%20anterior%20orbital%20gyrus.obj",
+    "sha256": "002e84a975f6c26b5a68094a1576a3aee80f55a11ab645d3adeee091d68962ac"
+  },
+  {
+    "id": "FJ7465M",
+    "name": "Right anterior orbital gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7465M_BP29916_FMA256198_Right%20anterior%20orbital%20gyrus.obj",
+    "sha256": "09576da7e67c3a3d4d75e95d155138fd45f14b22fd595703f9a51e41c32b935a"
+  },
+  {
+    "id": "FJ7466",
+    "name": "Left lateral orbital gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7466_BP29925_FMA72757_Left%20lateral%20orbital%20gyrus.obj",
+    "sha256": "a1a988a7f55e0901bebbf8bf17c9cf897a850bd4a75362023b0dbef5548c9d8b"
+  },
+  {
+    "id": "FJ7466M",
+    "name": "Right lateral orbital gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7466M_BP29920_FMA72756_Right%20lateral%20orbital%20gyrus.obj",
+    "sha256": "a25229cc5a70693fa5e3436df878850c0feac6863a2132dd8f68a44e198c8639"
+  },
+  {
+    "id": "FJ7467",
+    "name": "Left medial orbital gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7467_BP29924_FMA72759_Left%20medial%20orbital%20gyrus.obj",
+    "sha256": "77f98495380b4ef0293021e404c1d55f86b03f4ae64e4f4babf092499e03b509"
+  },
+  {
+    "id": "FJ7467M",
+    "name": "Right medial orbital gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7467M_BP29929_FMA72758_Right%20medial%20orbital%20gyrus.obj",
+    "sha256": "65dd56dc8726f7cddfb5cd788a8eca68ec70a448265d5303d5e7149a78adebdb"
+  },
+  {
+    "id": "FJ7468",
+    "name": "Left posterior orbital gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7468_BP29931_FMA80188_Left%20posterior%20orbital%20gyrus.obj",
+    "sha256": "9e8457534de9697799e7b1f9fa8d1db4edd651278b2961e93037d9f4fb32a174"
+  },
+  {
+    "id": "FJ7468M",
+    "name": "Right posterior orbital gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7468M_BP29918_FMA80187_Right%20posterior%20orbital%20gyrus.obj",
+    "sha256": "3cf80e55f9b44de75dd78128068576b0e2625e7217056359f42ca3e5c1c47af4"
+  },
+  {
+    "id": "FJ7469",
+    "name": "Left straight gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7469_BP29922_FMA72660_Left%20straight%20gyrus.obj",
+    "sha256": "3e4c6f8fcd00333350c77861486cdd84c8eed6c4a9f120c0fff742e6c8211948"
+  },
+  {
+    "id": "FJ7469M",
+    "name": "Right straight gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7469M_BP29910_FMA72659_Right%20straight%20gyrus.obj",
+    "sha256": "e8815236b093437b264412a5c6776def2e62f022f9eab6f19bf853f84d629045"
+  },
+  {
+    "id": "FJ7470",
+    "name": "Left cingulate gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7470_BP20829_FMA72718_Left%20cingulate%20gyrus.obj",
+    "sha256": "fc45f2b5c6086d04bce56e6201c967121822b2999291ce92fdc88ef5a863b915"
+  },
+  {
+    "id": "FJ7470M",
+    "name": "Right cingulate gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7470M_BP23974_FMA72717_Right%20cingulate%20gyrus.obj",
+    "sha256": "f253cd14553fded9c8e468eeb7338f0b9d3fd83654c9ee1d75ff000dad809e9f"
+  },
+  {
+    "id": "FJ7471",
+    "name": "Left cuneus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7471_BP29919_FMA72680_Left%20cuneus.obj",
+    "sha256": "73c145d98459fe3af73b2024b91630c90f5b70b2ec650e91b7b3ca3655b1274a"
+  },
+  {
+    "id": "FJ7471M",
+    "name": "Right cuneus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7471M_BP29915_FMA72679_Right%20cuneus.obj",
+    "sha256": "ca9aa9bd102eaaafb3e45942fc01c5ba6814141dafd244708a6615a35a93dc6c"
+  },
+  {
+    "id": "FJ7472",
+    "name": "Left fusiform gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7472_BP20995_FMA72690_Left%20fusiform%20gyrus.obj",
+    "sha256": "b7010be8c87e1e9080258028c9a223408c02b7f1bcbf61bdfaa0d48715e53ad6"
+  },
+  {
+    "id": "FJ7472M",
+    "name": "Right fusiform gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7472M_BP24018_FMA72689_Right%20fusiform%20gyrus.obj",
+    "sha256": "b9c10f3eee2fb2df89c7bc44aa2fc9ed8f83f357e79657e79ad754d0a3bdffcd"
+  },
+  {
+    "id": "FJ7473",
+    "name": "Left inferior temporal gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7473_BP22696_FMA72688_Left%20inferior%20temporal%20gyrus.obj",
+    "sha256": "5c9dc83eb8bef81115e6699f105d2679a2fa980d07d142d9c0028a78861d194f"
+  },
+  {
+    "id": "FJ7473M",
+    "name": "Right inferior temporal gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7473M_BP22176_FMA72687_Right%20inferior%20temporal%20gyrus.obj",
+    "sha256": "c6883a1604ad987b6d0254ee9699c3162c2f27151877610dcbd7d2c80f97c96d"
+  },
+  {
+    "id": "FJ7474",
+    "name": "Left lateral occipital gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7474_BP29927_FMA72678_Left%20lateral%20occipital%20gyrus.obj",
+    "sha256": "c70d6edd2319f537e027e6a476af2d0d377d9f22e07a547174fae19d5b0a6108"
+  },
+  {
+    "id": "FJ7474M",
+    "name": "Right lateral occipital gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7474M_BP29928_FMA72677_Right%20lateral%20occipital%20gyrus.obj",
+    "sha256": "e482b0fce22285a46de2242ca3ec6ebfb40a8000d9ad3f8f3d5c9590deb26266"
+  },
+  {
+    "id": "FJ7475",
+    "name": "Left lingual gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7475_BP29917_FMA72682_Left%20lingual%20gyrus.obj",
+    "sha256": "78efbe613c543f4b75b5775c9ac8ff9c2998f9028713e681bd8129156a78365a"
+  },
+  {
+    "id": "FJ7475M",
+    "name": "Right lingual gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7475M_BP29912_FMA72681_Right%20lingual%20gyrus.obj",
+    "sha256": "e0b3ee38b759259e3a1b5f5087e2f2a6eef761d9fa85e47e4dd3992d220c564e"
+  },
+  {
+    "id": "FJ7476",
+    "name": "Left parahippocampal gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7476_BP22707_FMA72706_Left%20parahippocampal%20gyrus.obj",
+    "sha256": "0328cb7c089ef863c3ee899f048496a98ebb6cf5b439b6d83dba205f89948d05"
+  },
+  {
+    "id": "FJ7476M",
+    "name": "Right parahippocampal gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7476M_BP22184_FMA72705_Right%20parahippocampal%20gyrus.obj",
+    "sha256": "541c9b6836ebcea582fbd4d78a98afa499a979edd0dd041f87f0b5c84e76a35e"
+  },
+  {
+    "id": "FJ7478",
+    "name": "Left superior occipital gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7478_BP29923_FMA72676_Left%20superior%20occipital%20gyrus.obj",
+    "sha256": "9a041dfa3d25991caa1f3863cfedd76c7300d3b9f38bedd5b064dc3b2ab5caf1"
+  },
+  {
+    "id": "FJ7478M",
+    "name": "Right superior occipital gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7478M_BP29921_FMA72675_Right%20superior%20occipital%20gyrus.obj",
+    "sha256": "0f31a80151c865b7650a1326af0faedadc6197e41949ed52919598697f0f572f"
+  },
+  {
+    "id": "FJ7479",
+    "name": "Left superior temporal gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7479_BP29914_FMA72684_Left%20superior%20temporal%20gyrus.obj",
+    "sha256": "81446a29e939e6afe5d1889d3dd564c43ef719e6a2fb955d917828a90a51e607"
+  },
+  {
+    "id": "FJ7479M",
+    "name": "Right superior temporal gyrus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7479M_BP29913_FMA72683_Right%20superior%20temporal%20gyrus.obj",
+    "sha256": "161625f7a1434cb04b02c8b930781ec68c57d1fa00b51665f40d3a0393bc4f55"
+  },
+  {
+    "id": "FJ7481",
+    "name": "Right substantia nigra",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7481_BP29932_FMA73539_Right%20substantia%20nigra.obj",
+    "sha256": "18eed2b7eba9bd335ef5085229b2a96d43c1286bbf1841ec25211b204f749536"
+  },
+  {
+    "id": "FJ7481M",
+    "name": "Left substantia nigra",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7481M_BP29933_FMA73540_Left%20substantia%20nigra.obj",
+    "sha256": "b0b4fe36d3fcaa333c00a64c4e1b39e1ca71621c427ff18bb36abf0b2ae40731"
+  },
+  {
+    "id": "FJ7482",
+    "name": "Right subthalamic nucleus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7482_BP29871_FMA73367_Right%20subthalamic%20nucleus.obj",
+    "sha256": "3bcd7cb944635ea68b5118211f4c699ebacda3383f1b3a79251737670df177ed"
+  },
+  {
+    "id": "FJ7482M",
+    "name": "Left subthalamic nucleus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7482M_BP29878_FMA73368_Left%20subthalamic%20nucleus.obj",
+    "sha256": "3cf00b13869c48d7f6cca56d2d0b020dd2012485d3874e07bba84069bf85dc2e"
+  },
+  {
+    "id": "FJ7498",
+    "name": "Left fornix of forebrain",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7498_BP23782_FMA72925_Left%20fornix%20of%20forebrain.obj",
+    "sha256": "fd3bbab401e6f92dc3a3b5309f00dead9c3d0320f2871e483cd538ea0d4e9cb9"
+  },
+  {
+    "id": "FJ7498M",
+    "name": "Right fornix of forebrain",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7498M_BP24080_FMA72924_Right%20fornix%20of%20forebrain.obj",
+    "sha256": "2700281b02dbb8fdc75a1026e4f0d336e89178a646e55c76ffe9285d512e5541"
+  },
+  {
+    "id": "FJ7499",
+    "name": "Periventricular nucleus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7499_BP29908_FMA84354_Periventricular%20nucleus.obj",
+    "sha256": "d29675cc8e2f6d1bb894d32c2bc2ac75f5767184e8fc6b26c1092ea871ea5f0f"
+  },
+  {
+    "id": "FJ7499M",
+    "name": "Periventricular nucleus",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7499M_BP29908_FMA84354_Periventricular%20nucleus.obj",
+    "sha256": "6408afe067074c84f80aafa02d590f13151b0886a251dcc91665fc52b3db5bc5"
+  },
+  {
+    "id": "FJ7501",
+    "name": "Right optic nerve",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7501_BP23301_FMA50875_Right%20optic%20nerve.obj",
+    "sha256": "15c204aca7e2140d534e10e1bc048cfe8ed67a5ab480365be2fbff5c8e5b398f"
+  },
+  {
+    "id": "FJ7501M",
+    "name": "Left optic nerve",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7501M_BP23214_FMA50878_Left%20optic%20nerve.obj",
+    "sha256": "b0ffb2097bb6fd3609c68df8aea9b5383c074863e0b4583184a7135ccbae5c54"
+  },
+  {
+    "id": "FJ7502",
+    "name": "Right optic tract",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7502_BP23107_FMA62382_Right%20optic%20tract.obj",
+    "sha256": "35c11b2f84b723d1ed5197cd2b2ad06e6f69769e6dc2bd0f0ca70502c59b33b8"
+  },
+  {
+    "id": "FJ7502M",
+    "name": "Left optic tract",
+    "url": "https://github.com/olivercase/body_parts_3d_api/blob/main/meshes/FJ7502M_BP23128_FMA67936_Left%20optic%20tract.obj",
+    "sha256": "0d10bf207eba841f998a3407a2091e81b45b9b6fdaca8c04a2aa2ad3baafb7aa"
+  }
+]
